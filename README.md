@@ -1,4 +1,4 @@
-# Diablo II 1.00: proprietary build inputs
+# Diablo II 1.03: proprietary build inputs
 
 | File | Source | Kind | RVA | Bytes | SHA-256 |
 |---|---|---|---|---:|---|
@@ -20,6 +20,6 @@
 | `Game/rsrc/RT_ICON-2.bin` | Game.exe | RT_ICON 2 | `0x3D7F8` | 296 | `3011be8eb8dd19d79d08082b5fb09e7a8ccc0548b7d183b6ff6de34aac6c2a23` |
 | `Game/rsrc/RT_ICON-3.bin` | Game.exe | RT_ICON 3 | `0x3D948` | 744 | `149b2b9cd8d13c0c6a4f74f014ea48edf1dcddb0d0af275599243fe7c0618a4f` |
 | `Game/rsrc/RT_ICON-4.bin` | Game.exe | RT_ICON 4 | `0x3DC30` | 296 | `2184578b5f74d6b34fcf33499287955ccb1ce307ecbde8e5ba4dcb89f22d732a` |
+| `Storm/rdata/0x10030750.bin` | Storm.dll | data table (.rdata) | `0x30750` | 2,322 | `40aa56a35549261f51545f334eedeffa6188ecfc3ed04f4ff83faf83b9184c05` |
 | `Storm/rsrc/BLIZZARDKEY.bin` | Storm.dll | type 256 "BLIZZARDKEY" | `0x3E240` | 84 | `59d13e8e08b95be3413fab49d724cb913bad527134638bafcad0c0aa35837be9` |
 | `Storm/rsrc/SYSTEMPALETTE.pcx` | Storm.dll | type 256 "SYSTEMPALETTE" | `0x3E298` | 899 | `4d0e296ea43dc6eaf5e96c913ef1640ef8da08b5cc16580403413b32df05ab6e` |
-| `Storm/rdata/0x10030750.bin` | Storm.dll | data table (.rdata) | `0x30750` | 2,322 | `40aa56a35549261f51545f334eedeffa6188ecfc3ed04f4ff83faf83b9184c05` |
