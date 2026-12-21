@@ -1,4 +1,6 @@
-# Diablo II 1.04b: proprietary build inputs
+# Diablo II 1.05b: proprietary build inputs
+
+The 1.05b build reads the same files as 1.04b: none of them changed since 1.04b. This branch starts as a copy of branch v1.04b.
 
 | File | Source | Kind | RVA | Bytes | SHA-256 |
 |---|---|---|---|---:|---|
