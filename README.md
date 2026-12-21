@@ -1,4 +1,6 @@
-# Diablo II 1.04b: proprietary build inputs
+# Diablo II 1.08: proprietary build inputs
+
+The 1.08 build reads the same files as 1.07: the 1.04b files plus the two 1.07 expansion icons, which 1.08 keeps. This branch starts as a copy of branch v1.07.
 
 | File | Source | Kind | RVA | Bytes | SHA-256 |
 |---|---|---|---|---:|---|
@@ -86,3 +88,12 @@ D2VidTst.exe 1.04b (sha256 `78d6a6b3a53e99672b36b2ab5ab5d88d012c0fa8d777951b3b16
 | `D2VidTst/rsrc/1045/STRING-1.bin` | D2VidTst.exe | RT_STRING 1, language 1045 | `0x2F180` | 2,438 | `52314e1c53d629ea00ff76f263276bf569487d41dac6d9ee6d74b9b5368cc531` |
 | `D2VidTst/rsrc/1045/STRING-2.bin` | D2VidTst.exe | RT_STRING 2, language 1045 | `0x2FB08` | 2,740 | `88f474b20ac0beb502b6de7433962f11de5c25c39a9f930174eb1d9f517cfea2` |
 | `D2VidTst/rsrc/1045/STRING-3.bin` | D2VidTst.exe | RT_STRING 3, language 1045 | `0x305C0` | 2,074 | `8b235dd5c7b4e272e015725921ca36b80fbe0ac3f33b3c205e3f13c937163c3b` |
+
+## Added for 1.07
+
+The Lord of Destruction 1.07 executables add the expansion icon. `DiabloII/rsrc/101.ico` is replaced (the table above lists the 1.00 - 1.06b icon; `DiabloII/rsrc/RT_ICON-*.bin` stay the 1.00 files, the 1.07 build reads only the .ico); `Game/rsrc/103.ico` is new.
+
+| File | Source | Kind | RVA | Bytes | SHA-256 |
+|---|---|---|---|---:|---|
+| `DiabloII/rsrc/101.ico` | Diablo II.exe 1.07 | RT_GROUP_ICON 101 (RT_ICON 1 + 2) | `0x07B30` | 2,550 | `f0fd4d770e00f5d6dc16ab98e2c5c318f91297453027a9e360bd9757884fd972` |
+| `Game/rsrc/103.ico` | Game.exe 1.07 | RT_GROUP_ICON 103 (RT_ICON 5 + 6) | `0x577E0` | 2,550 | `2ab6ef057937188ac210415c6ab467ab122c762310b1c458412abf3a7d0f6879` |
