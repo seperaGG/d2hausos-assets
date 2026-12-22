@@ -1,4 +1,4 @@
-# Diablo II 1.09: proprietary build inputs
+# Diablo II 1.09b: proprietary build inputs
 
 | File | Source | Kind | RVA | Bytes | SHA-256 |
 |---|---|---|---|---:|---|
