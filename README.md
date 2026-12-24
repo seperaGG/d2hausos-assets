@@ -1,4 +1,6 @@
-# Diablo II 1.09d: proprietary build inputs
+# Diablo II 1.10: proprietary build inputs
+
+The files are the same as in 1.09d; the RVA column gives their places in the 1.09d modules.
 
 | File | Source | Kind | RVA | Bytes | SHA-256 |
 |---|---|---|---|---:|---|
